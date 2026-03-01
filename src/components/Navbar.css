@@ -1,0 +1,117 @@
+/* src/components/Navbar.css */
+.navbar {
+    width: 100%;
+    background-color: rgba(0,0,0,0.7); /* tummempi tausta */
+    padding: 0.5rem 2rem;
+    position: fixed;   /* pysyy ylhäällä */
+    top: 0;
+    left: 0;
+    z-index: 100;      /* aina päällä */
+    
+    width: 100vw;               /* 100% viewportin leveydestä */
+  background-color: rgba(0,0,0,0.7);
+  padding: 0.5rem 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;    /* keskittää slottien sisällön */
+  box-sizing: border-box;     /* padding ei venytä leveydestä yli */
+
+  }
+  
+  .nav-slots {
+    list-style: none;
+    display: flex;           /* lapset vierekkäin */
+    justify-content: space-between;  /* jakaa tilaa tasaisesti */
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;               /* pieni tila slotien välillä */
+  }
+  
+  .nav-slots li a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: background 0.3s;
+  }
+  
+  .nav-slots li a:hover {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 5px;
+  }
+  
+  .nav-haku {
+    padding: 0.3rem 0.5rem;
+    border-radius: 5px;
+    border: none;
+  }
+  
+  .nav-login {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    border: none;
+    background-color: #22448c;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .nav-login:hover {
+    background-color: rgb(75, 130, 203);
+  }
+
+  .hamburger {
+    display: none;
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  @media (max-width: 768px) {
+
+    .navbar {
+      justify-content: space-between;
+    }
+  
+    .hamburger {
+      display: block;
+    }
+  
+    .nav-slots {
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.9);
+  
+      flex-direction: column;
+      align-items: center;
+  
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+  
+    .nav-slots.open {
+      max-height: 500px;
+    }
+  
+    .nav-slots li {
+      width: 100%;
+      text-align: center;
+      padding: 1rem 0;
+    }
+  
+    .nav-haku {
+      width: 80%;
+    }
+  }
+
+  

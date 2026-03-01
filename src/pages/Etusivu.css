@@ -1,0 +1,259 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+h1 {
+  color:white;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: 500;
+  text-shadow: 0 0 10px black;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+h2 {
+  color: white;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: 500;
+  text-shadow: 0 0 10px black;
+  font-size: clamp(1rem, 4vw, 2.5rem);
+}
+
+h3 {
+  color: white;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: 400;
+  text-shadow: 0 0 10px black;
+  font-size: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+p {
+  color: white;
+  text-shadow: 2px 2px 6px black;
+  font-family: 'Open Sans', sans-serif;
+  max-width: 800px;
+}
+
+.etusivu {
+  min-height: 100vh;                
+  width: 100%;
+  background-image: url("../assets/koli.jpg");  
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;  
+  background-attachment: fixed;
+
+  display: flex;                 
+  flex-direction: column;   
+  justify-content: flex-start;
+  align-items: center;          
+  text-align: center;       
+  padding: 3rem 2rem;
+  gap: 1rem;                
+}
+
+/*********************/
+/*LUONTOKOHTEET CSS:*/
+
+.luontokohteet {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(46, 76, 54);
+}
+
+.luonto-kuva {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  background-image: url("../assets/koli2.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.luonto-kuva h1 {
+  font-family: 'Helvetica', sans-serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 500;
+  text-shadow: 0 0 10px black;
+  z-index: 2;
+  text-align: center;
+}
+
+.teksti {
+  padding: 2rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: 'Open Sans', sans-serif;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .luonto-kuva {
+    height: 40vh;
+  }
+
+  .luonto-kuva::after {
+    height: 80px;
+    border-bottom-left-radius: 50% 80px;
+    border-bottom-right-radius: 50% 80px;
+  }
+
+  .teksti {
+    padding: 1rem;
+    margin-top: -40px;
+  }
+}
+
+/*********************/
+/*AKTIVITEETIT CSS:*/
+
+.aktiviteetit {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  padding: 2rem;
+  gap: 2rem;
+
+  background-color: rgb(35, 98, 93);
+}
+
+.aktiviteetit h1 {
+  text-align: center;
+}
+
+.sisalto {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.vasen {
+  flex: 0 0 650px;
+}
+
+.vasen p {
+  max-width: none;
+}
+
+.oikea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.kuva img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.video {
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 16 / 9;
+}
+
+.video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+@media (max-width: 900px) {
+  .sisalto {
+    flex-direction: column;
+  }
+
+  .vasen {
+    flex: none;
+  }
+
+  .oikea {
+    align-items: center;
+  }
+}
+
+
+/*********************/
+/*RUOKA CSS:*/
+
+
+.ruoka {
+  min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    gap: 1rem;
+
+    background-color: rgb(67, 55, 45);
+}
+
+.ruoka-kuva-lohko {
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
+  gap: 0.8rem;
+}
+
+.ruoka-linkki {
+  display: block;
+  max-width: 80px;
+  margin: 0;
+}
+
+.ruoka-linkki img {
+  width: 100%;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.ruoka-linkki img:hover {
+  transform: scale(1.05);
+}
+
+.ruoka-linkki-teksti-lohko {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ruoka-linkki-teksti {
+  color: white;
+  text-shadow: 2px 2px 6px black;
+  font-family: 'Open Sans', sans-serif;
+  max-width: 800px;
+  margin-left: 2rem;
+}
+
